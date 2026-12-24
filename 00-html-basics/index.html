@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML5 Fundamentals Practice & Handwritten Notes">
+    <title>00 - HTML5 Basics & Notes</title>
+</head>
+<body>
+
+    <!-- 1. Semantic Header & Navigation -->
+    <header>
+        <h1>HTML5 Fundamentals & Course Notes</h1>
+        <p>Practical reference covering Semantic HTML, Forms, Tables, and Media.</p>
+        <nav>
+            <ul>
+                <li><a href="#semantic-section">Semantic Structure</a></li>
+                <li><a href="#table-section">Tables</a></li>
+                <li><a href="#form-section">Forms & Validation</a></li>
+                <li><a href="#notes-section">Course Notes (Images)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- 2. Main Content -->
+    <main>
+
+        <!-- Section 1: Semantic Elements -->
+        <section id="semantic-section">
+            <h2>1. Semantic HTML5 Elements</h2>
+            <article>
+                <h3>Why Semantic Tags Matter?</h3>
+                <p>
+                    Using tags like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, 
+                    <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code> improves 
+                    <strong>SEO</strong> and <strong>Accessibility</strong> compared to generic <code>&lt;div&gt;</code> tags.
+                </p>
+                <details>
+                    <summary>Quick Tip: Block vs Inline Elements</summary>
+                    <p>Block elements start on a new line (e.g., <code>div, p, h1</code>), while inline elements take only required width (e.g., <code>span, a, strong</code>).</p>
+                </details>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- Section 2: Tables -->
+        <section id="table-section">
+            <h2>2. HTML Tables Structure</h2>
+            <table border="1" cellpadding="8">
+                <caption>Course Modules Overview</caption>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Topic</th>
+                        <th>Key Tags / Attributes</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>01</td>
+                        <td>Text & Links</td>
+                        <td><code>&lt;h1-h6&gt;, &lt;p&gt;, &lt;a href target&gt;</code></td>
+                        <td>Completed</td>
+                    </tr>
+                    <tr>
+                        <td>02</td>
+                        <td>Media</td>
+                        <td><code>&lt;img src alt&gt;, &lt;video&gt;, &lt;audio&gt;</code></td>
+                        <td>Completed</td>
+                    </tr>
+                    <tr>
+                        <td>03</td>
+                        <td>Forms</td>
+                        <td><code>&lt;form&gt;, &lt;input&gt;, &lt;select&gt;, required</code></td>
+                        <td>Completed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Section 3: Forms & Built-in Validation -->
+        <section id="form-section">
+            <h2>3. Forms & Built-in Validation</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Developer Registration Sample</legend>
+
+                    <div>
+                        <label for="fullname">Full Name:</label><br>
+                        <input type="text" id="fullname" name="fullname" placeholder="Mohamed Thabet" required minlength="3">
+                    </div>
+                    <br>
+
+                    <div>
+                        <label for="email">Email Address:</label><br>
+                        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    </div>
+                    <br>
+
+                    <div>
+                        <label for="track">Preferred Track:</label><br>
+                        <select id="track" name="track">
+                            <option value="dotnet">Full Stack .NET</option>
+                            <option value="backend">Backend Engineering</option>
+                            <option value="frontend">Frontend Development</option>
+                        </select>
+                    </div>
+                    <br>
+
+                    <div>
+                        <label>Experience Level:</label><br>
+                        <input type="radio" id="junior" name="level" value="junior" checked>
+                        <label for="junior">Junior</label>
+                        <input type="radio" id="mid" name="level" value="mid">
+                        <label for="mid">Mid-Level</label>
+                    </div>
+                    <br>
+
+                    <div>
+                        <label for="bio">Short Notes:</label><br>
+                        <textarea id="bio" name="bio" rows="3" cols="35" placeholder="Write your notes here..."></textarea>
+                    </div>
+                    <br>
+
+                    <button type="submit">Submit Form</button>
+                    <button type="reset">Reset</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- Section 4: Your Handwritten Notes Gallery -->
+        <section id="notes-section">
+            <h2>4. Course Handwritten Notes</h2>
+            <p>Snapshots from my personal study notebook:</p>
+
+            <!-- كرر بلوك figure ده لكل صورة ملاحظات تضيفها جوه فولدر notes -->
+            <figure>
+                <img src="notes/note-1.jpg" alt="HTML Basics Notes - Page 1" width="600">
+                <figcaption>Note 1: HTML Document Structure & Core Tags</figcaption>
+            </figure>
+
+            <figure>
+                <img src="notes/note-2.jpg" alt="HTML Forms and Semantic Tags - Page 2" width="600">
+                <figcaption>Note 2: Semantic Elements & Form Attributes</figcaption>
+            </figure>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- 3. Semantic Footer -->
+    <footer>
+        <p>Built by <strong>Mohamed Thabet</strong> | Full Stack .NET Bootcamp Practice</p>
+    </footer>
+
+</body>
+</html>

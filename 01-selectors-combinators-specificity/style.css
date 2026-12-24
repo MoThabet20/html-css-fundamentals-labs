@@ -1,0 +1,24 @@
+/* to make many styles in internal elements */
+/*element selector*/
+.container {
+    background-color: lightblue;
+}
+
+/* id selector */
+#title {
+    color: red;
+}
+
+p{
+    font-size: 10px;
+}
+
+/* universal selector */
+*{
+    background-color: lightseagreen;
+}
+
+/* grouping selectors */
+#title, p {
+    color: green;
+}

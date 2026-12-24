@@ -22,3 +22,32 @@ p{
 #title, p {
     color: green;
 }
+
+/* attribute selectors */
+/* attribute selector */
+input[type= "text"]{
+    background-color: red;
+}
+
+input[type= "email"]{
+    color: green;
+}
+
+/* boolean attribute selector */
+input[required]{
+    border: 2px solid blue;
+}
+/* links selector from start*/
+a[href^="https"]{
+    color: red;
+}
+
+/* links selector from end (extension)*/
+a[href$=".com"]{
+    color: green;
+}
+
+/* links selector all links that contain on google */
+a[href*="google"]{
+    color: cadetblue;
+}

@@ -1,0 +1,42 @@
+a{
+   text-decoration: none;
+}
+/* take a first "a" element */
+header ul > a {
+    color: red;
+}
+
+/* take a first "li" element */
+header ul > li {
+    color: red;
+}
+
+/* adjust sibling */
+header ul a + li a {
+    color: green;
+}
+
+/* new css version that update how
+    i catch a specific item by id or class */
+header  {
+    background-color: black;
+    #link{
+        text-decoration: none;
+    }
+}
+
+p:not(.noSelect) {
+    color: red;
+}
+
+/* there is a difference between :is() and :where() called specificity */
+p:is(.noSelect) + p {
+    color: blue;
+}
+p:where(.noSelect) {
+    color: blue;
+}
+
+p:has(span) {
+    color: green;
+}

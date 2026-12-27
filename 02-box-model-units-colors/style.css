@@ -1,0 +1,60 @@
+p{
+    /* background-color:red; */
+    /* for all directions
+    padding: 40px;
+/*
+    /* padding executed clockwise */
+    /* padding-top: 70px;
+    padding-right: 50px;
+    padding-bottom: 30px;
+    padding-left: 20px; */
+
+    /* padding: 50px 50px 30px 20px; */
+
+    /* with 3 values */
+    /* padding: [top] [right/left] [bottom] */
+     /* padding: 50px 50px 30px; */
+
+     /* Margin */
+
+     /* margin-top: 100px;
+     margin-bottom: 100px;   */
+     
+
+}   
+*{
+/* to restore the initial value of: margin ,padding */
+     margin: 0;
+     padding: 0;
+         /* use it to protect my content from the effect of padding size */
+    box-sizing: border-box; /* default value */
+}
+
+/* .box{
+    width: 400px;
+    height: 400px;
+    background-color: red;
+    padding:100px; */
+    /* use it to protect my content from the effect of padding size */
+    /* box-sizing: border-box; default value */
+
+    /* for y-axis */
+    /* padding-block: 100px; */
+
+      /* for x-axis */
+    /* padding-inline-start: 100px; */
+/* } */
+.box-contianer{
+    /* to make the image is a background of text */
+    background-image: url(/Images/Friends.png);
+    background-position: center center;
+    background-size:cover; 
+    width: 50vw;
+    height: 50vh;
+    p{
+        color:aliceblue;
+        font-size: 30px;
+  
+    }
+
+}

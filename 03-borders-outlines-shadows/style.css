@@ -1,0 +1,19 @@
+.box-contianer{
+    /* border-width: 5px;
+    border-style: solid;
+    border-color:brown; */
+    /* border-radius: 10px; */
+
+    /* short hand for border */
+/* border: 1px solid; border-radius: 20px 0 0 0;     */
+/* border-top-left-radius: 10px; */
+    /* above the border out the width*/
+    
+    outline:  none;
+
+    /* shadaw for box not text */
+    /*           x-aixs, y-axis, blur radius, rgba */
+    /* box-shadow: inset  10px 10px 5px rgba(0, 0, 0, 0.5); */
+box-shadow: 0 0 0 4px red, 0 0 0 8px blue;
+
+}

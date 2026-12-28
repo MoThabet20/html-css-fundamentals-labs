@@ -1,0 +1,35 @@
+
+/*importing font*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+p{
+   /* font-size: 20px;  */
+   /* text-indent: 2em; width: 200px;  */
+   font: italic bold 20px/1.2 Georgia, serif; 
+   /* font-size: 2rem; */
+    font-weight: 900; /*100 --> 900, bold->700,normal->400, medium->500 */
+    /* font-style: italic; normal, italic, oblique */
+    /*use it if i want to use a external font         font type */
+    font-family: 'Roboto', sans-serif;
+
+    /* to make the sentense in The standard method */
+    /* line-height: 1.5; */
+    /* make spaces between characters */
+    /* letter-spacing: 0.7rem; */
+    /* between words */
+    /* word-spacing: 1rem; */
+    line-height: 3rem;
+   text-transform: capitalize; /* to make the text in small caps */
+   text-decoration: none; /* to make the text underlined */ 
+   /*to use specific number of pixels to display large sentences*/
+    /* width: 400px; */
+    /* overflow: hidden;
+    border: 1px solid black;
+    text-overflow: ellipsis; */
+
+    /* white space */
+    /* white-space: normal; default value */
+    /* white-space: nowrap; to make the text in one line */
+    /* white-space: pre; to make the text in one line and keep the spaces */
+
+    
+}

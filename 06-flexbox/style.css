@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+/*div{*/
+    /* height: 100vh; */
+   /* full control by display-flex */
+    /*advantage: 1- full control in putting 
+                    it in x-axis or y-axis  */
+   /* display: flex;
+   justify-content: flex-start; /*x-axis start,end and center*/
+   /* justify-content: flex-end;
+   justify-content:center; */ 
+   /* X direction */
+  /* justify-content: space-between; /*so far */
+   /* justify-content: space-around;
+   justify-content: space-evenly ; */
+
+/* if space is less than space-evenly */
+    /* gap : 10px; */
+
+/* Y-Direction */
+/* flex-direction: column; to controll in horizantal y-axis */
+/* align-items: flex-start;
+align-items: flex-end;
+align-items: center; */
+
+/*}*/
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: beige;
+    padding: 10px;
+    ul{
+        display: flex;
+        align-items: center;
+        list-style-type: none;
+        gap: 20px;    
+    }
+}

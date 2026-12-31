@@ -1,0 +1,103 @@
+/* pseudo class */
+/*button{
+    background-color: aquamarine;
+    color: blue;
+}*/
+a:hover{
+    color: rgba(173, 23, 23, 0.658);
+}
+
+/* button:focus{
+    background-color: burlywood;
+}
+button:active{
+    background-color: yellowgreen;
+} */
+/*with boolean result*/
+/* button:disabled{
+    background-color: cadetblue;
+}
+p:first-child
+{
+    color: aqua;
+
+}
+p:last-child
+{
+    color: red;
+
+} */
+/* in spaceific range */
+/* p:nth-child(1)
+{
+    background-color: black;
+    color: goldenrod;
+
+} */
+
+/* p:nth-child(odd)
+{
+    background-color: black;
+    color: goldenrod;
+
+} */
+/* by type */
+/* p:nth-of-type(2)
+{
+    background-color: blue;
+    color: goldenrod;
+
+} */
+
+/* pseudo element */
+/* adding fake html elements to html page */
+p::after{
+    content: "😂 ";
+}
+
+/* p::before{
+    content: "🎶";
+} */
+
+a{
+    /*to make line manually  */
+    text-decoration: none;
+    position: relative;
+    &::after{
+        content: " ";
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        width: 100%;
+        height: 2px;
+        background-color: blue;
+
+    }
+
+}
+p::first-letter{
+font-size: 32px;
+font-weight: bold;
+color: brown;
+}
+
+p::first-line{
+font-size: 32px;
+color: blue;
+}
+
+p
+{
+    line-height: 1.5;
+}
+/* selection */
+p::selection
+{
+    background-color: green;
+    color: black;
+}
+button:not(.active)
+{
+    
+}
